@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090514">
+<meta name="description" content="Site officiel AURA FA RP — règlement et communauté.">
+<title>AURA FA RP — Site officiel</title>
+<style>
+:root{--bg:#090514;--panel:#160d29;--panel2:#20113b;--violet:#9b4dff;--pink:#d56bff;--text:#f6efff;--muted:#b7a7ca;--line:rgba(177,102,255,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#37105c 0,transparent 52%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(9,5,20,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:2px}.brand img{width:58px;height:42px;object-fit:cover;object-position:center;border-radius:8px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:3px}
+nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:var(--pink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;background:linear-gradient(120deg,#7026c9,#c04dff);color:white;font-weight:800;border:1px solid #d59aff66;box-shadow:0 8px 30px #a02bff35;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.secondary{background:#1b1030;border:1px solid var(--line);box-shadow:none}
+.hero{padding:80px 0 78px;text-align:center;position:relative;overflow:hidden}.hero-logo{width:min(460px,85%);max-height:230px;object-fit:contain;border-radius:14px;filter:drop-shadow(0 0 30px #9b4dff55);margin:0 auto 25px;display:block}.eyebrow{display:inline-block;border:1px solid #a34dff66;background:#24103d;color:#e0b5ff;border-radius:99px;padding:6px 13px;font-size:11px;font-weight:900;letter-spacing:2px}
+h1{font-size:clamp(44px,8vw,82px);line-height:1.03;letter-spacing:-3px;margin:20px 0 14px;font-weight:1000}.glow{color:#d18aff;text-shadow:0 0 35px #a12aff88}.hero p{max-width:640px;margin:0 auto 28px;color:var(--muted);font-size:17px}.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:55px}.stat{background:#160d29bd;border:1px solid var(--line);border-radius:15px;padding:18px}.stat strong{display:block;font-size:21px;color:#d9a3ff}.stat span{font-size:11px;color:var(--muted);letter-spacing:1.5px}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:32px}.kicker{color:#d18aff;font-size:11px;letter-spacing:3px;font-weight:900}.section-head h2{font-size:clamp(30px,5vw,43px);margin:7px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#211238,#120b20);border:1px solid var(--line);border-radius:17px;padding:23px}.icon{width:42px;height:42px;border-radius:12px;background:#3a1760;color:#e0b5ff;display:grid;place-items:center;font-size:20px;margin-bottom:14px}.card h3{margin:0 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}
+.rules{display:grid;grid-template-columns:245px 1fr;gap:20px;align-items:start}.side{position:sticky;top:98px;background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:12px}.side a{display:block;padding:10px 12px;border-radius:9px;color:var(--muted);font-size:14px}.side a:hover{background:#321751;color:white}.rule-content{display:grid;gap:14px}.rule{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:23px;scroll-margin-top:100px}.rule h3{margin:0 0 12px;color:#d4a0ff}.rule ol{margin:0;padding-left:22px;color:#d6c9e6}.rule li{padding:4px 0}
+.join{background:linear-gradient(120deg,#351052,#170d2a);border:1px solid #b65bff55;border-radius:22px;padding:45px 25px;text-align:center}.join h2{font-size:clamp(28px,5vw,42px);margin:0 0 8px}.join p{color:var(--muted);margin:0 auto 22px}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){nav{display:none}.hero{padding:55px 0}.stats{gap:8px}.stat{padding:12px 6px}.stat strong{font-size:17px}.stat span{font-size:9px}.cards{grid-template-columns:1fr}.rules{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:5px}.side a{white-space:nowrap}.rule{padding:18px}section{padding:48px 0}}
+</style></head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#accueil"><img src="logo-aura.gif" alt="Logo AURA FA RP"><span>AURA FA RP<small>UNIVERS ROLEPLAY</small></span></a>
+<nav><a href="#accueil">Accueil</a><a href="#reglement">Règlement</a><a href="#sanctions">Sanctions</a></nav>
+<a class="btn" href="https://discord.gg/aurafa" target="_blank" rel="noopener">Rejoindre Discord ↗</a>
+</div></header>
+<main>
+<section class="hero" id="accueil"><div class="wrap">
+<img class="hero-logo" src="logo-aura.gif" alt="Logo violet AURA FA RP">
+<span class="eyebrow">BIENVENUE DANS L'UNIVERS AURA</span>
+<h1>VOTRE HISTOIRE.<br><span class="glow">VOTRE RP.</span></h1>
+<p>Bienvenue sur AURA FA RP. Découvrez notre règlement, respectez les autres joueurs et construisez votre propre histoire dans la ville.</p>
+<div class="hero-actions"><a class="btn" href="#reglement">Lire le règlement ↓</a><a class="btn secondary" href="https://discord.gg/aurafa" target="_blank" rel="noopener">Rejoindre la communauté</a></div>
+<div class="stats"><div class="stat"><strong>AURA FA RP</strong><span>COMMUNAUTÉ</span></div><div class="stat"><strong>FA RP</strong><span>UNIVERS ROLEPLAY</span></div><div class="stat"><strong>RESPECT</strong><span>RÈGLE N°1</span></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="kicker">L'ESPRIT AURA</div><h2>Une ville, des histoires.</h2><p>Le sérieux du roleplay commence par le respect de chacun.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">⚖</div><h3>Respect</h3><p>Respectez les joueurs, le staff et les règles de la communauté, en jeu comme en dehors.</p></div>
+<div class="card"><div class="icon">🎭</div><h3>Immersion RP</h3><p>Jouez des scènes cohérentes, crédibles et agréables pour toutes les personnes impliquées.</p></div>
+<div class="card"><div class="icon">🤝</div><h3>Fair-play</h3><p>Privilégiez le scénario et le plaisir de jeu plutôt que la victoire à tout prix.</p></div>
+</div></div></section>
+<section id="reglement"><div class="wrap"><div class="section-head"><div class="kicker">À LIRE AVANT DE JOUER</div><h2>Règlement officiel</h2><p>Chaque joueur doit connaître et respecter les règles suivantes.</p></div>
+<div class="rules"><aside class="side"><a href="#general">01 · Général</a><a href="#roleplay">02 · RolePlay</a><a href="#conduite">03 · Conduite</a><a href="#illegal">04 · Illégal</a><a href="#services">05 · Services publics</a><a href="#vocal">06 · Vocal</a><a href="#staff">07 · Staff</a></aside>
+<div class="rule-content">
+<article class="rule" id="general"><h3>01 — Règlement général</h3><ol><li>Le respect envers tous les joueurs et le staff est obligatoire.</li><li>Les propos racistes, discriminatoires, haineux ou le harcèlement sont interdits.</li><li>Le spam, le flood et la publicité non autorisée sont interdits.</li><li>La triche, les exploits volontaires et les logiciels donnant un avantage sont interdits.</li><li>Il est interdit de contourner une sanction ou de se connecter avec un autre compte pour l'éviter.</li><li>En cas de désaccord, ouvrez un ticket et restez courtois.</li></ol></article>
+<article class="rule" id="roleplay"><h3>02 — Règlement RolePlay</h3><ol><li>Le FearRP est obligatoire : votre personnage doit craindre pour sa vie face à un danger crédible.</li><li>Le PainRP est obligatoire : jouez les conséquences de vos blessures.</li><li>Le MetaGaming est interdit : n'utilisez pas en RP des informations obtenues hors RP.</li><li>Le PowerGaming est interdit : ne forcez pas une action irréaliste ou impossible.</li><li>Le FreeKill et le FreePunch sont interdits : toute violence doit avoir une raison RP valable.</li><li>Le RevengeKill est interdit : ne revenez pas vous venger en exploitant les informations d'une scène terminée.</li><li>Le NoFear et le comportement anti-RP sont interdits.</li><li>Ne quittez pas volontairement le jeu pour éviter une scène ou ses conséquences.</li><li>Respectez le MassRP et la cohérence des lieux fréquentés.</li></ol></article>
+<article class="rule" id="conduite"><h3>03 — Conduite et véhicules</h3><ol><li>Adoptez une conduite cohérente avec la situation et le véhicule utilisé.</li><li>Le VDM et le CarKill volontaires sont interdits.</li><li>Les véhicules ne doivent pas servir à provoquer volontairement des scènes sans raison RP.</li><li>Respectez les conséquences des collisions et des accidents.</li><li>Les véhicules de service sont réservés aux usages autorisés par leur fonction.</li></ol></article>
+<article class="rule" id="illegal"><h3>04 — Activités illégales</h3><ol><li>Toute action illégale doit avoir une justification RP et respecter les règles du serveur.</li><li>Les braquages, prises d'otages et kidnappings doivent laisser place à une scène cohérente.</li><li>Le tir sans raison RP valable est interdit.</li><li>Respectez le FearRP et les possibilités de réaction des autres joueurs.</li><li>L'abus de mécaniques de jeu pour obtenir un avantage est interdit.</li><li>Les conditions particulières des braquages et des scènes à risque peuvent être précisées par la direction.</li></ol></article>
+<article class="rule" id="services"><h3>05 — Services publics</h3><ol><li>Les policiers, EMS et autres agents doivent respecter les procédures de leur service.</li><li>Les abus de pouvoir sont interdits.</li><li>Les EMS doivent respecter leur rôle de secours et les règles de neutralité définies par le serveur.</li><li>La corruption éventuelle doit suivre les règles spécifiques de la direction.</li><li>Les équipements et véhicules de service doivent être utilisés dans le cadre de leurs fonctions.</li></ol></article>
+<article class="rule" id="vocal"><h3>06 — Règlement vocal</h3><ol><li>Utilisez un micro permettant une communication compréhensible.</li><li>Les cris, bruits, musiques et soundboards abusifs sont interdits.</li><li>Ne perturbez pas une scène RP avec des conversations HRP.</li><li>Respectez la parole et le confort des autres joueurs.</li></ol></article>
+<article class="rule" id="staff"><h3>07 — Staff et réclamations</h3><ol><li>Adressez vos demandes au staff via les moyens prévus, notamment les tickets Discord.</li><li>Fournissez des explications honnêtes et des preuves si vous en avez.</li><li>Les faux signalements et les mensonges lors d'un ticket sont interdits.</li><li>Les désaccords doivent être exprimés calmement et sans harcèlement.</li><li>Les décisions de modération doivent être respectées pendant leur application ; une contestation peut être faite via un recours.</li></ol></article>
+</div></div></div></section>
+<section id="sanctions"><div class="wrap"><div class="section-head"><div class="kicker">APPLICATION DU RÈGLEMENT</div><h2>Sanctions possibles</h2><p>La sanction dépend de la gravité, du contexte et des récidives.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">⚠</div><h3>Avertissement</h3><p>Rappel des règles pour une infraction légère ou une première erreur.</p></div>
+<div class="card"><div class="icon">⏱</div><h3>Exclusion temporaire</h3><p>Kick ou bannissement temporaire selon la situation.</p></div>
+<div class="card"><div class="icon">⛔</div><h3>Bannissement définitif</h3><p>Pour les infractions graves ou les comportements répétés.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="join"><h2>Prêt à rejoindre AURA FA RP ?</h2><p>Retrouvez la communauté, posez vos questions et suivez les annonces sur notre Discord.</p><a class="btn" href="https://discord.gg/aurafa" target="_blank" rel="noopener">REJOINDRE LE DISCORD ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© AURA FA RP — Tous droits réservés.</span><span>Le règlement peut être mis à jour par la direction.</span></div></footer>
+</body></html>
